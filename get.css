@@ -1,0 +1,29 @@
+body{
+    background: url(/nature1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+}    
+.gets {
+    margin-top: 50%;
+    margin-left: 45%;
+    color: transparent;
+    background-color: transparent;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.gets:hover {
+    background-color: #8a8c8e;
+}
+
+.gets:active {
+    background-color: #004299;
+}
+
+.gets:focus {
+    outline: none;
+    border: 2px solid #0056b3;
+}
